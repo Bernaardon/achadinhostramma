@@ -9,7 +9,7 @@ export const site = {
   // Frase curta que acompanha o nome.
   lema: 'Achados do Mercado Livre',
   // Domínio final, sem barra no fim. Ex.: 'https://achadosdodia.com.br'. Alimenta canonical, sitemap e og:url.
-  dominio: null,
+  dominio: 'https://achadinhostramma.com.br',
   // WhatsApp dele (46) 99986-5845, com a mensagem pronta pedindo para entrar no grupo (pedido dele em 18/12/2026).
   whatsappGrupo: 'https://wa.me/5546999865845?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Achadinhos%20Tramma%20e%20quero%20entrar%20no%20grupo%20de%20ofertas.',
   whatsappNumero: '(46) 99986-5845',

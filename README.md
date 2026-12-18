@@ -31,7 +31,7 @@ Início · Todos os achados (busca, categoria, tipo, preço, ordem) · Casa e co
 4. Carrossel "Em destaque", os que mais vendem, banners, casa e cozinha, até R$ 30, beleza, novidades, confiança, dúvidas, grupo do WhatsApp e rodapé.
 
 ## Publicação
-- No ar em https://achadinhos-tramma.pages.dev (Cloudflare Pages, projeto `achadinhos-tramma`, envio direto).
+- Domínio: https://achadinhostramma.com.br (e www), ligado ao projeto `achadinhos-tramma` do Cloudflare Pages (envio direto). Endereço reserva: https://achadinhos-tramma.pages.dev.
 - Para atualizar: `npm install`, `npm run build`, compacte o conteúdo de `dist/` em .zip e, no painel da Cloudflare, abra o projeto e use "Criar implantação". Ou, com o Wrangler: `npx wrangler pages deploy dist --project-name achadinhos-tramma`.
 - `public/_headers` deixa o endereço .pages.dev fora do Google; o domínio próprio fica liberado.
 
