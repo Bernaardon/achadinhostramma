@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Carrinho Lotado Sim | Grupo de achadinhos no WhatsApp</title>
-<meta name="description" content="Achadinhos da Shopee, Mercado Livre, Amazon e Magalu com preço caído, o dia inteiro no seu WhatsApp. Entrar no grupo é grátis.">
+<meta name="description" content="O preço caiu? Você fica sabendo primeiro. Achadinhos da Shopee, Mercado Livre, Amazon e Magalu no seu WhatsApp, sem pagar nada.">
 <link rel="canonical" href="https://achadinhostramma.com.br/">
 <meta name="theme-color" content="#120a04">
 <meta property="og:type" content="website">
@@ -252,6 +252,106 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
   .surge,.msg{opacity:1;transform:none}
   .barra{transform:none}
 }
+
+/* ===== versão 3: estrutura nova ===== */
+.hero h1 span{display:inline}
+.hero .sub strong{display:inline-block;color:#1a0b02;background:var(--laranja2);padding:0 8px;border-radius:8px;font-weight:800;transform:rotate(-1.5deg)}
+.cta-card{display:flex;align-items:center;gap:16px;width:min(100%,460px);text-decoration:none;background:linear-gradient(135deg,#2bdc6f,#18b856);color:var(--zapEsc);border-radius:24px;padding:14px 22px 14px 14px;box-shadow:0 16px 40px rgba(37,211,102,.32),inset 0 -3px 0 rgba(0,0,0,.14);position:relative;overflow:hidden;isolation:isolate;transition:transform .18s ease,box-shadow .18s ease}
+.cta-card:hover{transform:translateY(-3px);box-shadow:0 22px 50px rgba(37,211,102,.44),inset 0 -3px 0 rgba(0,0,0,.14)}
+.cta-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-120%);animation:brilho 3.2s ease-in-out infinite}
+.cta-card img{width:58px;height:58px;border-radius:16px;flex:none;box-shadow:0 0 0 3px rgba(255,255,255,.6)}
+.cta-card .t{flex:1;text-align:left}
+.cta-card b{display:block;font:900 clamp(18px,2vw,21px)/1.15 var(--tit)}
+.cta-card small{display:flex;align-items:center;gap:6px;font:600 14px/1.3 var(--corpo);opacity:.85;margin-top:3px}
+.cta-card small i{width:8px;height:8px;border-radius:50%;background:var(--zapEsc);animation:ping2 1.8s infinite}
+@keyframes ping2{0%{box-shadow:0 0 0 0 rgba(6,59,28,.5)}80%,100%{box-shadow:0 0 0 9px rgba(6,59,28,0)}}
+.cta-card .seta{flex:none;width:44px;height:44px;border-radius:50%;background:rgba(6,59,28,.12);display:grid;place-items:center;font:900 22px/1 var(--tit);transition:transform .2s}
+.cta-card:hover .seta{transform:translateX(4px)}
+.hero .cta-card{margin-inline:0}
+@media (max-width:899px){.hero .cta-card{margin-inline:auto}}
+
+/* numeros */
+.numeros{padding:clamp(44px,6vw,64px) 0 0}
+.numeros ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.numeros li{text-align:center;background:var(--card);border:1px solid var(--linha);border-radius:var(--r);padding:clamp(20px,3vw,30px) 12px}
+.numeros strong{display:block;font:900 clamp(36px,5vw,58px)/1 var(--tit);color:#fff;letter-spacing:-.03em}
+.numeros strong em{font-style:normal;color:var(--laranja)}
+.numeros span{display:block;margin-top:8px;color:var(--suave);font-weight:600;font-size:clamp(14px,1.5vw,16px)}
+
+/* faixa de lojas */
+.faixa.lojasf{background:var(--creme);color:#2a1606;transform:rotate(1deg);margin-top:clamp(44px,6vw,64px)}
+.faixa.lojasf .trilho{animation-duration:26s;animation-direction:reverse}
+.faixa.lojasf span:after{content:"🛒";font-size:.75em}
+
+/* ofertas de exemplo */
+.ofertas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.oferta{position:relative;background:var(--card);border:1px solid var(--linha);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.oferta:hover{transform:translateY(-6px) rotate(-.4deg);border-color:var(--linha2);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.oferta .foto{position:relative;background:#fff;aspect-ratio:1}
+.oferta .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.oferta:hover .foto img{transform:scale(1.05)}
+.oferta .tag{position:absolute;top:14px;left:14px;background:var(--laranja);color:#1a0b02;font:800 13px/1 var(--tit);padding:8px 12px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.oferta .loja{position:absolute;bottom:14px;right:14px;background:rgba(18,10,4,.82);color:#fff;font:700 12px/1 var(--corpo);padding:7px 11px;border-radius:999px;backdrop-filter:blur(6px)}
+.oferta .info{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.oferta h3{font-size:19px;line-height:1.25}
+.oferta .preco{font:900 30px/1 var(--tit);color:var(--zap);margin-top:auto;padding-top:10px}
+.oferta .preco small{font-size:16px;margin-right:2px}
+.aviso-ex{text-align:center;font-size:13px;color:var(--suave);margin-top:18px;opacity:.85}
+
+/* como funciona */
+.check3{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.check3 span{display:inline-flex;align-items:center;gap:8px;background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.3);color:#c9f5d9;font-weight:700;font-size:15px;padding:9px 14px;border-radius:999px}
+.check3 span:before{content:"✓";color:var(--zap);font-weight:900}
+.priv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:30px}
+.priv div{background:var(--card);border:1px solid var(--linha);border-radius:18px;padding:18px}
+.priv b{display:block;color:#fff;font:800 17px/1.25 var(--tit);margin-bottom:4px}
+.priv p{color:var(--suave);font-size:15px}
+@media (max-width:899px){.check3{justify-content:center}}
+
+/* motivos */
+.motivos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.motivo{background:var(--card);border:1px solid var(--linha);border-radius:var(--r);padding:clamp(26px,3vw,34px);transition:transform .25s,border-color .25s}
+.motivo:hover{transform:translateY(-4px);border-color:var(--linha2)}
+.motivo .ic{margin-bottom:20px}
+.motivo h3{font-size:21px;margin-bottom:8px}
+.motivo p{color:var(--suave)}
+
+/* abrindo o grupo */
+.abrindo{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:rgba(10,6,2,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.abrindo.on{opacity:1;visibility:visible}
+.abrindo .box{width:min(380px,100%);text-align:center;background:var(--card2);border:1px solid var(--linha2);border-radius:28px;padding:34px 26px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:scale(.92);transition:transform .3s cubic-bezier(.2,.9,.3,1.3)}
+.abrindo.on .box{transform:none}
+.abrindo img{width:84px;height:84px;border-radius:50%;margin:0 auto 18px;box-shadow:0 0 0 5px rgba(255,122,26,.25)}
+.abrindo h3{font-size:22px;margin-bottom:6px}
+.abrindo p{color:var(--suave);margin-bottom:18px}
+.abrindo .carrega{height:6px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden;margin-bottom:18px}
+.abrindo .carrega i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--zap),#7dffb0);border-radius:inherit}
+.abrindo.on .carrega i{animation:enche 1.2s ease forwards}
+@keyframes enche{to{width:100%}}
+.abrindo a{color:var(--laranja2);font-weight:700}
+.abrindo button{margin-top:14px;background:none;border:0;color:var(--suave);font:600 14px var(--corpo);cursor:pointer;padding:10px;min-height:44px}
+
+@media (max-width:899px){
+  .ofertas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ofertas .oferta:nth-child(3){display:none}
+  .motivos{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .numeros ul{gap:10px}
+  .numeros li{padding:18px 6px}
+  .ofertas{grid-template-columns:minmax(0,1fr)}
+  .ofertas .oferta:nth-child(3){display:flex}
+  .oferta{flex-direction:row}
+  .oferta .foto{width:42%;flex:none;aspect-ratio:auto}
+  .oferta .tag{top:10px;left:10px;font-size:11px;padding:6px 9px}
+  .oferta .loja{display:none}
+  .oferta .info{padding:16px}
+  .oferta h3{font-size:16px}
+  .oferta .preco{font-size:24px}
+  .priv{grid-template-columns:minmax(0,1fr)}
+  .cta-card{padding:12px 16px 12px 12px;gap:12px}
+  .cta-card img{width:50px;height:50px}
+}
 </style>
 </head>
 <body>
@@ -259,7 +359,7 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
 <header id="cabeca">
   <div class="wrap">
     <a class="marca" href="#topo"><img src="/logo-512.webp" alt="" width="42" height="42">Carrinho&nbsp;<b>Lotado Sim</b></a>
-    <a class="btn" href="/grupo" data-cta="topo">Entrar no grupo</a>
+    <a class="btn" href="/grupo" data-cta="topo">Entrar grátis</a>
   </div>
 </header>
 
@@ -267,14 +367,15 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
   <section class="hero">
     <div class="wrap">
       <div class="texto">
-        <span class="selo"><i class="vivo"></i>Ofertas novas o dia inteiro</span>
-        <h1>O carrinho lota. <span>O bolso agradece.</span></h1>
-        <p class="sub">A gente garimpa os <b>achadinhos com preço caído</b> da Shopee, Mercado Livre, Amazon e Magalu e manda direto no seu WhatsApp. Você só escolhe o que quer.</p>
-        <a class="btn grande" href="/grupo" data-cta="hero">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg>
-          Entrar no grupo grátis
+        <span class="selo"><i class="vivo"></i>Achadinhos saindo agora no grupo</span>
+        <h1>O preço caiu? <span>Você fica sabendo primeiro.</span></h1>
+        <p class="sub">Casa, beleza, moda e tecnologia com preço lá embaixo, garimpados na Shopee, Mercado Livre, Amazon e Magalu. Tudo no seu WhatsApp, <strong>sem pagar nada</strong>.</p>
+        <a class="cta-card" href="/grupo" data-cta="hero">
+          <img src="/logo-512.webp" alt="" width="58" height="58">
+          <span class="t"><b>Entrar no grupo VIP</b><small><i></i>WhatsApp · entrada na hora</small></span>
+          <span class="seta" aria-hidden="true">→</span>
         </a>
-        <div class="garantias"><span>100% grátis</span><span>Só admins postam</span><span>Sai quando quiser</span></div>
+        <div class="garantias"><span>Só lojas oficiais</span><span>Zero spam</span><span>Sai quando quiser</span></div>
       </div>
       <div class="palco" aria-hidden="true">
         <div class="anel"></div>
@@ -295,27 +396,46 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
     </div>
   </div>
 
-  <div class="lojas">
+  <div class="numeros">
     <div class="wrap">
-      <p>Achados das lojas que você já conhece</p>
-      <ul class="surge"><li>Shopee</li><li>Mercado Livre</li><li>Amazon</li><li>Magalu</li></ul>
+      <ul class="surge">
+        <li><strong data-conta="4">4</strong><span>lojas oficiais garimpadas</span></li>
+        <li><strong><em>R$</em> 0</strong><span>para entrar e ficar</span></li>
+        <li><strong data-conta="100" data-suf="%">100%</strong><span>dos links são das lojas oficiais</span></li>
+      </ul>
     </div>
   </div>
 
-  <section class="demo">
+  <section>
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="selo">Olha o tipo de achado</span>
+        <h2>Achados assim chegam <em>direto no seu celular</em></h2>
+        <p class="lead">Preço bom, loja conhecida e link pronto para comprar. Sem precisar caçar nada.</p>
+      </div>
+      <div class="ofertas">
+        <article class="oferta surge"><div class="foto"><img src="/a-espremedor.webp" alt="Espremedor de limão" width="480" height="480" loading="lazy"><span class="tag">+10 mil vendidos</span><span class="loja">Mercado Livre</span></div><div class="info"><h3>Espremedor de limão Wow</h3><span class="preco"><small>R$</small>23,49</span></div></article>
+        <article class="oferta surge"><div class="foto"><img src="/a-oleo-elseve.webp" alt="Óleo Elseve Extraordinário" width="480" height="480" loading="lazy"><span class="tag">1º em cabelo</span><span class="loja">Mercado Livre</span></div><div class="info"><h3>Óleo Elseve Extraordinário</h3><span class="preco"><small>R$</small>35,16</span></div></article>
+        <article class="oferta surge"><div class="foto"><img src="/a-fita-led.webp" alt="Fita de LED 10 metros" width="480" height="480" loading="lazy"><span class="tag">+10 mil vendidos</span><span class="loja">Mercado Livre</span></div><div class="info"><h3>Fita de LED 10 m</h3><span class="preco"><small>R$</small>46,54</span></div></article>
+      </div>
+      <p class="aviso-ex">Exemplos ilustrativos, com preços vistos no Mercado Livre em 17/12/2026. No grupo, as ofertas mudam o dia todo.</p>
+    </div>
+  </section>
+
+  <section class="demo bloco">
     <div class="wrap">
       <div class="texto surge">
         <div class="cab">
-          <span class="selo">Assim chega no seu celular</span>
-          <h2>A oferta aparece.<br><em>Você só toca e compra.</em></h2>
-          <p class="lead">Foto, preço e link direto da loja, tudo numa mensagem. Sem enrolação.</p>
+          <span class="selo">Como funciona</span>
+          <h2>Um toque e você está dentro.<br><em>Simples assim.</em></h2>
+          <p class="lead">Você entra no grupo e as ofertas começam a chegar. Gostou de uma? Toca no link e compra na loja oficial.</p>
         </div>
-        <ul class="lista">
-          <li><i>1</i><span><b>Ofertas o dia inteiro.</b> Sempre que aparece um preço bom, ele vai para o grupo.</span></li>
-          <li><i>2</i><span><b>Só o que vale a pena.</b> A gente filtra antes, para não lotar seu celular de bobagem.</span></li>
-          <li><i>3</i><span><b>Cupom e frete grátis</b> avisados na hora, antes de acabar.</span></li>
-        </ul>
-        <a class="btn" href="/grupo" data-cta="demo">Quero receber as ofertas</a>
+        <div class="check3"><span>Sem app novo</span><span>Sem cadastro</span><span>Sem e-mail</span></div>
+        <div class="priv">
+          <div><b>Só a gente posta</b><p>Ninguém manda mensagem além dos admins. Nada de bagunça.</p></div>
+          <div><b>Silencie à vontade</b><p>As ofertas ficam lá. Você olha quando quiser.</p></div>
+        </div>
+        <a class="btn" href="/grupo" data-cta="demo">Entrar agora, é grátis</a>
       </div>
       <div>
         <div class="cel" aria-label="Exemplo de mensagens de oferta no grupo">
@@ -329,60 +449,40 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
             </div>
           </div>
         </div>
-        <p class="nota">Exemplo ilustrativo, com preços vistos no Mercado Livre em 17/12/2026.</p>
+        <p class="nota">Exemplo ilustrativo de como as ofertas aparecem no grupo.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa lojasf" aria-hidden="true">
+    <div class="trilho">
+      <span>Shopee</span><span>Mercado Livre</span><span>Amazon</span><span>Magalu</span><span>Shopee</span><span>Mercado Livre</span><span>Amazon</span><span>Magalu</span>
+      <span>Shopee</span><span>Mercado Livre</span><span>Amazon</span><span>Magalu</span><span>Shopee</span><span>Mercado Livre</span><span>Amazon</span><span>Magalu</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="cab surge">
+        <h2>3 motivos para entrar <em>hoje</em></h2>
+      </div>
+      <div class="motivos">
+        <div class="motivo surge"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2.5L4.5 13.5H11l-1 8 8.5-11H12z"/></svg></div><h3>Antes de esgotar</h3><p>Promoção boa some em minutos. No grupo, o aviso chega na hora e você pega antes da maioria.</p></div>
+        <div class="motivo surge"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></svg></div><h3>Só link oficial</h3><p>Todo link abre a própria Shopee, Mercado Livre, Amazon ou Magalu. A gente nunca pede Pix, senha ou dados.</p></div>
+        <div class="motivo surge"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 14.5V4h10.5l6.5 6.5-10 10z"/><circle cx="8.5" cy="8.5" r="1.6"/></svg></div><h3>Cupom e frete grátis</h3><p>Quando aparece cupom ou frete grátis, ele vai junto com a oferta. É só usar.</p></div>
       </div>
     </div>
   </section>
 
   <section style="padding-top:0">
     <div class="wrap">
-      <div class="cab surge">
-        <h2>Entrar leva <em>5 segundos</em></h2>
-        <p class="lead">Sem cadastro, sem aplicativo novo, sem pagar nada.</p>
-      </div>
-      <div class="passos">
-        <div class="passo surge"><h3>Toque em "Entrar"</h3><p>O WhatsApp abre direto no grupo. É só confirmar.</p></div>
-        <div class="passo surge"><h3>Receba os achados</h3><p>As ofertas chegam ao longo do dia. Pode silenciar e olhar quando quiser.</p></div>
-        <div class="passo surge"><h3>Compre na loja oficial</h3><p>O link abre a própria Shopee, Mercado Livre, Amazon ou Magalu. Você paga lá, com a segurança de sempre.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bloco">
-    <div class="wrap">
-      <div class="cab surge">
-        <h2>Por que entrar no <em>Carrinho Lotado</em></h2>
-      </div>
-      <div class="grade">
-        <div class="bene surge"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M8.5 11h5M11 8.5v5"/></svg></div><div><h3>A gente garimpa por você</h3><p>Nada de passar horas rolando a tela atrás de promoção. Só chega o que vale a pena.</p></div></div>
-        <div class="bene surge"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2.5L4.5 13.5H11l-1 8 8.5-11H12z"/></svg></div><div><h3>Você fica sabendo primeiro</h3><p>Preço baixo e cupom acabam rápido. No grupo, você vê antes de esgotar.</p></div></div>
-        <div class="bene surge"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 8.5h-3v7h3l5 4v-15z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg></div><div><h3>Sem bagunça</h3><p>Só os admins postam. Nada de corrente, áudio ou conversa paralela.</p></div></div>
-        <div class="bene surge"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></svg></div><div><h3>Compra segura</h3><p>Todo link vai para a loja oficial. A gente nunca pede pagamento, senha ou dados seus.</p></div></div>
-      </div>
-      <div class="regras surge">
-        <h3>Regras do<br>grupo</h3>
-        <ul>
-          <li>Só os admins enviam mensagens</li>
-          <li>Links só das lojas oficiais</li>
-          <li>Nada de spam, corrente ou golpe</li>
-          <li>Respeito sempre, com todo mundo</li>
-          <li>Nunca pedimos senha, Pix ou dados</li>
-          <li>Pode sair quando quiser, sem aviso</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="cab surge"><h2>Dúvidas <em>rápidas</em></h2></div>
+      <div class="cab surge"><h2>Ficou alguma <em>dúvida?</em></h2></div>
       <div class="faq">
-        <details class="surge"><summary>É grátis mesmo?</summary><p>Sim. Entrar e ficar no grupo não custa nada. Você só paga se decidir comprar algum produto, direto na loja.</p></details>
-        <details class="surge"><summary>Vou receber muita mensagem?</summary><p>As ofertas saem ao longo do dia, sempre que aparece um achado bom. Se preferir, silencie o grupo e confira quando der. Você não perde nada, as ofertas ficam lá.</p></details>
-        <details class="surge"><summary>Como eu compro?</summary><p>Toque no link da oferta. Ele abre a página do produto na Shopee, Mercado Livre, Amazon ou Magalu, e você finaliza a compra lá, normalmente.</p></details>
-        <details class="surge"><summary>Meu número fica visível?</summary><p>No WhatsApp, os membros de um grupo podem ver o número uns dos outros. Como só os admins postam, ninguém fica puxando conversa.</p></details>
+        <details class="surge"><summary>É grátis mesmo?</summary><p>É. Entrar e ficar no grupo não custa nada. Quando você compra por um link, a loja paga uma pequena comissão para nós, sem mudar o seu preço.</p></details>
+        <details class="surge"><summary>Vou receber muita mensagem?</summary><p>As ofertas saem ao longo do dia, sempre que aparece um achado bom. Se preferir, silencie o grupo e confira quando der. Nada se perde.</p></details>
+        <details class="surge"><summary>Os outros veem meu número?</summary><p>No WhatsApp, membros de um grupo podem ver o número uns dos outros. Como só os admins postam, ninguém fica puxando conversa.</p></details>
         <details class="surge"><summary>O preço pode mudar?</summary><p>Pode. Preço e estoque são das lojas e mudam rápido, por isso vale correr quando gostar de uma oferta.</p></details>
-        <details class="surge"><summary>Posso sair quando quiser?</summary><p>Pode. É só sair do grupo, sem precisar avisar ninguém.</p></details>
+        <details class="surge"><summary>E se eu quiser sair?</summary><p>É só sair do grupo, quando quiser, sem avisar ninguém.</p></details>
       </div>
     </div>
   </section>
@@ -391,9 +491,10 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
     <div class="wrap">
       <div class="caixa surge">
         <img src="/logo-512.webp" alt="" width="512" height="512" loading="lazy">
-        <h2>Bora lotar esse carrinho?</h2>
-        <p>A próxima oferta pode ser aquela que você estava esperando. Entra e confere.</p>
+        <h2>A próxima oferta pode sair agora</h2>
+        <p>E se for aquela que você estava esperando? Entra e fica de olho.</p>
         <a class="btn grande" href="/grupo" data-cta="final">Quero entrar no grupo</a>
+        <div class="garantias" style="justify-content:center;color:#ffeedd"><span>Grátis</span><span>Lojas oficiais</span><span>Sai quando quiser</span></div>
       </div>
     </div>
   </section>
@@ -408,6 +509,17 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
 </footer>
 
 <div class="barra" id="barra"><a class="btn" href="/grupo" data-cta="barra">Entrar no grupo grátis</a></div>
+
+<div class="abrindo" id="abrindo" role="dialog" aria-modal="true" aria-labelledby="abrindo-t">
+  <div class="box">
+    <img src="/logo-512.webp" alt="" width="84" height="84">
+    <h3 id="abrindo-t">Abrindo seu grupo...</h3>
+    <p>Quando o WhatsApp abrir, toque em <b>Entrar no grupo</b>.</p>
+    <div class="carrega"><i></i></div>
+    <a id="abrindo-link" href="/grupo">Não abriu? Toque aqui</a><br>
+    <button type="button" id="abrindo-fechar">Voltar para a página</button>
+  </div>
+</div>
 
 <script>
 {
@@ -424,7 +536,8 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
   aoRolar();
 
   const surge = document.querySelectorAll('.surge');
-  if (!('IntersectionObserver' in window) || calmo) {
+  const temIO = 'IntersectionObserver' in window;
+  if (!temIO || calmo) {
     surge.forEach(e => e.classList.add('on'));
   } else {
     const obs = new IntersectionObserver(es => es.forEach(e => {
@@ -433,28 +546,54 @@ footer p.aviso{flex-basis:100%;font-size:13px;opacity:.8;max-width:820px}
     surge.forEach(e => obs.observe(e));
   }
 
+  // numeros que sobem
+  const contas = document.querySelectorAll('[data-conta]');
+  const sobe = el => {
+    const alvo = +el.dataset.conta, t0 = performance.now(), dur = 1200;
+    const passo = t => { const p = Math.min(1, (t - t0) / dur); el.textContent = Math.round(alvo * (1 - Math.pow(1 - p, 3))) + (el.dataset.suf || ''); if (p < 1) requestAnimationFrame(passo); };
+    requestAnimationFrame(passo);
+  };
+  if (temIO && !calmo) {
+    const obsN = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { sobe(e.target); obsN.unobserve(e.target); } }), { threshold: .6 });
+    contas.forEach(c => { if (+c.dataset.conta > 0) { c.textContent = '0' + (c.dataset.suf || ''); obsN.observe(c); } });
+  }
+
+  // conversa animada
   const conversa = document.getElementById('conversa');
   const msgs = [...conversa.querySelectorAll('.msg')];
   const digitando = document.getElementById('digitando');
-  if (calmo || !('IntersectionObserver' in window)) {
+  if (calmo || !temIO) {
     msgs.forEach(m => m.classList.add('on')); digitando.remove();
   } else {
     let comecou = false;
-    const mostrar = (i) => {
-      if (i >= msgs.length) { digitando.style.display = 'flex'; return; }
+    const mostrar = i => {
       digitando.style.display = 'flex';
+      if (i >= msgs.length) return;
       setTimeout(() => {
         digitando.style.display = 'none';
         msgs[i].classList.add('on');
         setTimeout(() => mostrar(i + 1), 900);
       }, 1100);
     };
+    digitando.style.display = 'none';
     const obsCel = new IntersectionObserver(es => {
       if (es[0].isIntersecting && !comecou) { comecou = true; obsCel.disconnect(); mostrar(0); }
     }, { threshold: .35 });
-    digitando.style.display = 'none';
     obsCel.observe(conversa);
   }
+
+  // "abrindo seu grupo" antes de ir para o WhatsApp
+  const abrindo = document.getElementById('abrindo');
+  let timer;
+  document.querySelectorAll('a[href="/grupo"][data-cta]').forEach(a => a.addEventListener('click', ev => {
+    if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+    ev.preventDefault();
+    abrindo.classList.add('on');
+    clearTimeout(timer);
+    timer = setTimeout(() => { location.href = a.href; }, calmo ? 0 : 900);
+  }));
+  document.getElementById('abrindo-fechar').addEventListener('click', () => { clearTimeout(timer); abrindo.classList.remove('on'); });
+  addEventListener('pageshow', () => abrindo.classList.remove('on'));
 }
 </script>
 </body>
